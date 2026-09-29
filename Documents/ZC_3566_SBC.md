@@ -1,5 +1,7 @@
 # ZC-3566 (LPDDR3) SBC/Mainboard Specification
 
+[Download Rockchip RK3566 Datasheet V1.5 (2024-12-11)](./RK3566%20Spcification/Rockchip%20RK3566%20Datasheet%20V1.5-20241211.pdf)
+
 | Item | Details |
 | --- | --- |
 | Product | ZC-3566 intelligent mainboard |

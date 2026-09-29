@@ -27,6 +27,8 @@
 [YF-023D RK3566 SBC/mainboard/motherboard Specifications Sheet](./Documents/YF-023D_RK3566_SBC.md)
 [ZC-3566 (LPDDR3) SBC/Mainboard Specification](./Documents/ZC_3566_SBC.md)
 
+[Download Rockchip RK3566 Datasheet V1.5 (2024-12-11)](./Documents/RK3566%20Spcification/Rockchip%20RK3566%20Datasheet%20V1.5-20241211.pdf)
+
 # 
 
 ## Japan-Ready Wireless Option
